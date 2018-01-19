@@ -1,7 +1,9 @@
 Misc/layout.[jpg/png]
 12 rows
 8 columns 
+gutters 10px
 ish
+
 
 # 2018-01-19
 
