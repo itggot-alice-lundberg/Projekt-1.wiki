@@ -10,11 +10,12 @@ ish
 ## Vad har jag gjort idag?
 
 * Installerat github
-* Skapat en layout för startsidan
+* Påbörjat en layout för startsidan
 
 ## Vad har du lärt dig/vad var svårt?
 
 * Lärt mig lite om hur github fungerar. 
+* Svårt att skapa en layout med photoshop och kommer nog att göra den på papepr istället.
 
 ## Vad ska du göra nästa gång?
 
