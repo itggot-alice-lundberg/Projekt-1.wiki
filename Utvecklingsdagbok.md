@@ -1,4 +1,7 @@
 Misc/layout.[jpg/png]
+12 rows
+8 columns 
+ish
 
 # 2018-01-19
 
@@ -9,7 +12,7 @@ Misc/layout.[jpg/png]
 
 ## Vad har du lärt dig/vad var svårt?
 
-Lärt mig lite om hur github fungerar. 
+* Lärt mig lite om hur github fungerar. 
 
 ## Vad ska du göra nästa gång?
 
