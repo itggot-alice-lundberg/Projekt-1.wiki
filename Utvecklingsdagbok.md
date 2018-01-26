@@ -1,5 +1,3 @@
-Misc/layout.[jpg/png]
-
 # 2018-01-19
 
 ## Vad har jag gjort idag?
