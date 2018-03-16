@@ -1,3 +1,19 @@
+# 2018-03-16
+
+## Vad har jag gjort idag?
+
+* Försökt att påbörja stasis av de jag kom ihåg från genomgången.
+
+##Vad har du lärt dig/vad var svårt?
+
+* Förstår bättre om hur stasis fungerar men inte allt. Kommer behöva hjälp för att göra klart under nästa lektion.
+* Har inte vetat vad jag ska göra, skickade inlämningen i fel format så hade ingen feedback att utgå ifrån. 
+
+## Vad ska jag göra nästa gång?
+
+* Göra klart stasis.
+* Ska försöka skapa en bild till headern med PS (med hjälp av videorna som finns delade på classroom).
+
 #2018-02-09
 
 ## Vad har jag gjort idag?
